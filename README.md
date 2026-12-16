@@ -18,6 +18,11 @@ Spark streaming application.
 
 ## Architecture
 
+![Real-Time API Data Ingestion & Streaming Pipeline](architecture.png)
+
+The architecture diagram is available in
+[`architecture.png`](architecture.png).
+
 ``` text
 External API
     |
