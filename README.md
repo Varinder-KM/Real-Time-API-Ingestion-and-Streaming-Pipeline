@@ -85,24 +85,6 @@ Google Cloud Composer (Apache Airflow)
 6.  **Orchestration:** Airflow coordinates the workflow, and Dataproc
     provides the managed Spark execution environment.
 
-## Repository Structure
-
-The exact filenames may differ depending on your implementation. A
-typical layout is:
-
-``` text
-.
-├── producer/
-│   └── kafka_producer.py
-├── streaming/
-│   └── pyspark_streaming.py
-├── airflow/
-│   └── dags/
-│       └── streaming_pipeline_dag.py
-├── requirements.txt
-├── .env.example
-└── README.md
-```
 
 ## Prerequisites
 
