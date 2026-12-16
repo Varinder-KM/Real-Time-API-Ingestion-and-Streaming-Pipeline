@@ -174,7 +174,7 @@ Possible enhancements, if not already implemented, include:
 
 ## Author
 
-**Your Name**
+**Varinder Kumar**
 
 Data Engineering \| Python \| SQL \| Apache Kafka \| PySpark \| MongoDB
 \| GCP
